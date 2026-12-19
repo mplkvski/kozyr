@@ -13,6 +13,7 @@ background:radial-gradient(120% 60% at 50% 0%,#2b3a8f 0%,#141833 55%,#0d0f1a 100
 #kz .num{font-size:44px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
 #kz .lbl{font-size:11px;color:#9aa3c7;margin-top:6px;text-transform:uppercase;letter-spacing:.08em}
 #kz .sep{font-size:40px;font-weight:800;align-self:center;color:#5b6699;margin-top:-14px}
+#kz .price{display:flex;gap:14px;align-items:baseline;justify-content:center;margin:-8px 0 4px}#kz .price s{font-size:22px;color:#8d96bd}#kz .price b{font-size:40px;font-weight:800;color:#ffd76a}#kz .psub{font-size:14px;color:#b7c0e6;margin-bottom:18px}
 #kz .until{font-size:14px;color:#b7c0e6;margin:10px 0 24px}
 #kz .bar{width:100%;max-width:300px;height:6px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;margin:0 auto 26px}
 #kz .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff9f43,#ff4d4d);width:100%;transition:width 1s linear}
@@ -24,19 +25,21 @@ background:linear-gradient(90deg,#3d7bff,#6a5cff);box-shadow:0 10px 30px rgba(61
 @keyframes kzp{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
 #kz .note{font-size:13px;color:#8d96bd;margin-top:14px;max-width:320px}
 #kz.urgent .num{color:#ff6b6b}
-#kz.closed .clock,#kz.closed .bar,#kz.closed ul,#kz.closed .btn,#kz.closed .until{display:none}
+#kz.closed .clock,#kz.closed .bar,#kz.closed ul,#kz.closed .btn,#kz.closed .until,#kz.closed .price,#kz.closed .psub,#kz.closed .note{display:none}
 #kz .closedmsg{display:none;font-size:17px;line-height:1.45;color:#c9d0f0;max-width:320px;margin-top:10px}
 #kz.closed .closedmsg{display:block}
 </style>
 <div id="kz">
-  <div class="tag">Только для тебя · один раз</div>
+  <div class="tag">Специальная цена · 24 часа</div>
   <h1>Premium <span>по цене Стандарта</span></h1>
+  <div class="price"><s>743 zł</s><b>360 zł</b></div>
+  <div class="psub">Цена 360 zł действует, пока идёт таймер</div>
   <div class="clock">
     <div class="cell"><div class="num" id="kh">--</div><div class="lbl">часов</div></div><div class="sep">:</div>
     <div class="cell"><div class="num" id="km">--</div><div class="lbl">минут</div></div><div class="sep">:</div>
     <div class="cell"><div class="num" id="ks">--</div><div class="lbl">секунд</div></div>
   </div>
-  <div class="until" id="ku">до конца предложения</div>
+  <div class="until" id="ku">до конца специальной цены</div>
   <div class="bar"><i id="kb"></i></div>
   <ul>
     <li>🎧 <b>Носитель проверяет каждое</b> твоё голосовое</li>
@@ -44,9 +47,9 @@ background:linear-gradient(90deg,#3d7bff,#6a5cff);box-shadow:0 10px 30px rgba(61
     <li>⏰ <b>365 дней доступа</b> вместо 3 месяцев</li>
     <li>🛡 <b>Гарантия:</b> не почувствуешь результата — верну 100%</li>
   </ul>
-  <button class="btn" id="kgo">🎁 Забрать Premium</button>
-  <div class="note">Ссылка исчезнет, когда таймер дойдёт до нуля. Продлений не будет.</div>
-  <div class="closedmsg">⏳ <b>Предложение закрылось.</b><br><br>Если всё равно хочешь начать — напиши мне в бот одним словом «хочу», я отвечу сам.</div>
+  <button class="btn" id="kgo">Оплатить Premium — 360 zł</button>
+  <div class="note">После окончания таймера Premium — по обычной цене 743 zł.</div>
+  <div class="closedmsg">⏳ <b>Специальная цена закончилась.</b><br><br>Premium доступен по обычной цене 743 zł. Напиши в бот «хочу» — подскажу, как начать.</div>
 </div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
@@ -56,8 +59,9 @@ background:linear-gradient(90deg,#3d7bff,#6a5cff);box-shadow:0 10px 30px rgba(61
   if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#141833');tg.setBackgroundColor('#0d0f1a')}catch(e){}}
   var t=parseInt(q.get('t')||'0',10), end=parseInt(q.get('end')||'0',10);
   if(!end&&t) end=t+86400;
+  if(!end) end=Math.floor(Date.now()/1000)+86400;
   var total=86400, root=document.getElementById('kz');
-  if(end){var d=new Date(end*1000);document.getElementById('ku').textContent='до '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+' — потом ссылка исчезнет'}
+  if(end){var d=new Date(end*1000);document.getElementById('ku').textContent='до '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+' — потом обычная цена 743 zł'}
   function p(n){return (n<10?'0':'')+n}
   function tick(){
     if(!end){return}
@@ -77,4 +81,5 @@ background:linear-gradient(90deg,#3d7bff,#6a5cff);box-shadow:0 10px 30px rgba(61
   document.body.appendChild(root);
 })();
 </script>
+
 </body></html>
