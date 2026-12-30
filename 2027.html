@@ -12,29 +12,18 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;paddin
 h1{font-size:28px;line-height:1.12;margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
 h2{font-size:21px;line-height:1.2;margin:30px 0 12px;font-weight:800}
 p{margin:0}
-.hero{display:grid;grid-template-columns:1fr 124px;gap:14px;align-items:center;margin-bottom:16px}
-.hero img{width:124px;height:158px;object-fit:cover;border-radius:20px;border:2px solid rgba(255,215,106,.75)}
-.brand{font-size:14px;color:var(--dim);margin-bottom:8px;font-weight:600}
-.hero .sub{font-size:15px;line-height:1.4;color:var(--soft)}
-.offer{background:rgba(5,22,17,.72);border:1.5px solid rgba(255,215,106,.55);border-radius:22px;padding:16px;text-align:center}
-.pr{display:flex;align-items:baseline;justify-content:center;gap:12px}
-.pr s{font-size:21px;color:#8fb5a7}.pr b{font-size:46px;line-height:1;font-weight:800;color:var(--gold)}
-.pn{font-size:14px;color:var(--soft);margin:4px 0 12px}
-.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:14px}
-.cell{background:rgba(255,255,255,.09);border-radius:13px;padding:10px 0 8px}
-.num{font-size:29px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
-.lbl{font-size:12px;color:var(--dim);margin-top:4px}
+.first{text-align:center;padding:16px 0 6px}
+.tag{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.lvl{font-size:16px;color:var(--soft);margin-bottom:20px}
+.pr{display:flex;align-items:baseline;justify-content:center;gap:14px}
+.pr s{font-size:26px;color:#8fb5a7}.pr b{font-size:68px;line-height:1;font-weight:800;color:var(--gold);letter-spacing:-.02em}
+.cap{font-size:16px;color:var(--soft);margin:22px 0 10px}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:22px}
+.cell{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 0 11px}
+.num{font-size:42px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.lbl{font-size:13px;color:var(--dim);margin-top:6px}
 .btn{display:block;width:100%;border-radius:15px;padding:17px 10px;font-size:18px;font-weight:800;text-align:center;color:#2a1b00;text-decoration:none;background:linear-gradient(90deg,#ffd76a,#ffb03b);box-shadow:0 8px 26px rgba(255,176,59,.3)}
 .pay{font-size:13px;color:var(--dim);margin-top:10px}
-/* голосовое */
-.voice{display:flex;align-items:center;gap:12px;background:#174a3b;border-radius:20px 20px 20px 6px;padding:12px 14px;margin-top:12px}
-.play{flex:none;width:50px;height:50px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
-.play svg{width:22px;height:22px;fill:#2a1b00}
-.vb{flex:1;min-width:0}
-.vt{font-size:15px;font-weight:700;line-height:1.25;margin-bottom:6px}
-.wave{display:flex;align-items:center;gap:2px;height:26px;cursor:pointer}
-.wave i{flex:1;border-radius:2px;background:rgba(255,255,255,.32)}.wave i.on{background:var(--gold)}
-.vd{font-size:12px;color:var(--dim);margin-top:4px;font-variant-numeric:tabular-nums}
 /* уровни */
 .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:rgba(255,255,255,.08);border-radius:14px;padding:4px;margin-bottom:10px}
 .tabs button{border-radius:11px;padding:9px 2px;font-size:16px;font-weight:800;line-height:1.15}
@@ -50,14 +39,37 @@ p{margin:0}
 .list li:last-child{border-bottom:0}
 .list li:before{content:"";position:absolute;left:2px;top:11px;width:18px;height:18px;border-radius:50%;background:var(--gold)}
 .list li:after{content:"";position:absolute;left:8px;top:14px;width:5px;height:9px;border:solid #2a1b00;border-width:0 2.2px 2.2px 0;transform:rotate(42deg)}
-.prov{display:flex;align-items:center;gap:13px;width:100%;text-align:left;background:rgba(255,255,255,.08);border-radius:16px;padding:9px;margin-top:10px}
-.prov span:first-child{position:relative;flex:none;width:70px;height:86px;border-radius:11px;overflow:hidden}
-.prov img{width:100%;height:100%;object-fit:cover}
-.prov svg{position:absolute;inset:0;margin:auto;width:32px;height:32px;fill:#fff;filter:drop-shadow(0 1px 5px #000)}
-.prov b{display:block;font-size:16px;line-height:1.25;margin-bottom:3px}.prov em{font-style:normal;font-size:14px;color:var(--soft)}
-.bon{display:grid;grid-template-columns:1fr 1fr;gap:7px}
-.bon div{background:rgba(255,215,106,.1);border:1px solid rgba(255,215,106,.28);border-radius:14px;padding:11px 12px;font-size:15px;line-height:1.28;font-weight:600}
-.bon div:last-child:nth-child(odd){grid-column:1/-1}
+.gifts{background:linear-gradient(160deg,#ffe08a,#ffb942);color:#2a1b00;border-radius:24px;padding:20px 14px 14px;margin-top:32px}
+.gifts h2{margin:0 4px 4px;font-size:24px}.gifts>p{margin:0 4px 14px;font-size:15px;line-height:1.35;color:#5a3d05}
+.big{display:flex;align-items:center;gap:14px;background:#0f3a2d;color:#fff;border-radius:18px;padding:14px;margin-bottom:8px}
+.big svg{flex:none;width:92px;height:92px}
+.big b{display:block;font-size:25px;line-height:1.1;color:var(--gold);font-weight:800}.big span{display:block;font-size:15px;line-height:1.35;color:var(--soft);margin-top:4px}
+.bon{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bon div{background:#0f3a2d;color:#fff;border-radius:18px;padding:14px 12px;font-size:15px;line-height:1.25;font-weight:700}
+.bon svg{display:block;width:72px;height:72px;margin-bottom:9px}
+.bon div:last-child:nth-child(odd){grid-column:1/-1;display:flex;align-items:center;gap:14px}.bon div:last-child:nth-child(odd) svg{margin:0}
+h3{font-size:17px;margin:22px 0 10px;font-weight:700}
+.note{font-size:15px;color:var(--soft);margin:-6px 0 14px;line-height:1.35}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:max-content;gap:10px;overflow-x:auto;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.cir{grid-template-rows:auto auto;gap:14px 12px;align-items:start}
+.cir button{position:relative}.cir .pl{left:auto;right:4px;top:70px;margin:0;width:32px;height:32px;background:var(--gold);fill:#2a1b00;padding:8px 7px 8px 9px}
+.cir button{width:112px;text-align:center;font-size:13px;line-height:1.25;color:var(--soft)}
+.cir i{position:relative;display:block;width:104px;height:104px;margin:0 auto 7px;border-radius:50%;border:2.5px solid var(--gold);overflow:hidden;background:#123}
+.cir img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02)}
+.cir b{display:block;font-size:14px;color:#fff}
+.pl{position:absolute;left:50%;top:50%;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;background:rgba(0,0,0,.5);padding:9px 8px 9px 10px;fill:#fff}
+.reel button{position:relative;width:150px}.reel img{width:150px;height:267px;object-fit:cover;border-radius:16px;display:block}
+.txt img{height:210px;width:auto;border-radius:14px;display:block}
+.vo{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#174a3b;border-radius:16px;padding:10px 12px;margin-bottom:7px}
+.vo i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--gold);display:grid;place-items:center}.vo i svg{width:19px;height:19px;fill:#2a1b00}
+.vo span{flex:1;min-width:0;font-size:13px;color:var(--dim)}.vo b{display:block;font-size:15px;line-height:1.25;color:#fff}
+.vo u{display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.2);margin-top:7px;text-decoration:none}.vo u:before{content:"";display:block;height:3px;border-radius:2px;background:var(--gold);width:var(--p,0%)}
+.more{display:block;width:100%;padding:12px;border-radius:14px;border:1px solid rgba(255,255,255,.25);font-size:15px;font-weight:600}
+.round{width:min(86vw,380px);aspect-ratio:1;border-radius:50%!important;object-fit:cover;border:3px solid var(--gold);background:#123}
+.lbt{color:#fff;text-align:center;font-size:17px;margin-top:16px}
+.prov2{position:relative;display:block;width:100%;border-radius:20px;overflow:hidden;margin-top:12px;border:1px solid rgba(255,255,255,.16)}
+.prov2 img{display:block;width:100%}.prov2 .pl{width:68px;height:68px;top:auto;bottom:22px;margin:0 0 0 -34px;padding:19px 16px 19px 21px;background:rgba(0,0,0,.6)}
 .ex{display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}
 .ex::-webkit-scrollbar{display:none}
 .ex button{flex:none;width:132px;scroll-snap-align:start;scroll-margin-left:16px;text-align:left}
@@ -66,7 +78,7 @@ p{margin:0}
 .gar{background:#fff;color:#12352b;border-radius:20px;padding:18px;margin-top:28px}
 .gar h2{margin:0 0 8px;color:#0c5b42}
 .gar p{font-size:16px;line-height:1.45}.gar a{color:#0c5b42;font-weight:700}
-.last{margin-top:28px;text-align:center}.last .pr{margin-bottom:14px}
+.last{margin-top:32px;text-align:center}.last .pr{margin-bottom:6px}.last p{color:var(--soft);font-size:16px;margin-bottom:16px;font-variant-numeric:tabular-nums}.last p b{color:#fff}
 /* нижняя плашка */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(8,28,22,.96);border-top:1px solid rgba(255,255,255,.12);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
 .bar.on{transform:none;visibility:visible}
@@ -74,47 +86,33 @@ p{margin:0}
 .bar span{flex:none;font-size:12px;color:var(--dim);line-height:1.3}.bar span b{display:block;font-size:17px;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
 .bar .btn{padding:14px 8px;font-size:16px;box-shadow:none}
 .lb{position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.93);display:none;place-items:center;padding:56px 12px 20px}
-.lb.on{display:grid}.lb img,.lb video{max-width:100%;max-height:calc(100vh - 80px);border-radius:12px}
+.lb.on{display:grid}.lb>div{display:grid;justify-items:center}.lb img,.lb video{max-width:100%;max-height:calc(100vh - 80px);border-radius:12px}
 .lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;font-size:30px;line-height:1}
 .urgent .num,.urgent .bar span b{color:#ffb03b}
 .over{display:none;position:relative;font-size:18px;line-height:1.5;max-width:330px;margin:0 auto;padding:90px 16px;text-align:center}.over a{color:var(--gold)}
 .closed .wrap,.closed .bar,.closed .lb{display:none!important}.closed .over{display:block}
 :focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){#snow{display:none}.bar{transition:none}}
+[hidden]{display:none!important}
 </style></head><body>
 <div id="ng">
 <canvas id="snow" aria-hidden="true"></canvas>
 <main class="wrap">
-  <section class="hero">
-    <div>
-      <p class="brand">🎄 Польский вслух</p>
-      <h1>Хватит учить молча. Говори</h1>
-      <p class="sub">Говоришь с первого урока, а носитель слушает и поправляет.</p>
-    </div>
-    <img src="ng_foto.jpg" alt="Михаил, автор программы">
-  </section>
-
-  <section class="offer" id="offer">
+  <section class="first" id="offer">
+    <p class="tag">🎄 Польский вслух</p>
+    <h1>Premium на любой уровень</h1>
+    <p class="lvl">A1-A2, A2-B1 или B1-B2</p>
     <div class="pr"><s>743 zł</s><b>198 zł</b></div>
-    <p class="pn">Premium на любой уровень<br>только до Нового года</p>
+    <p class="cap">До Нового года осталось</p>
     <div class="clock">
       <div class="cell"><div class="num" id="d">--</div><div class="lbl" id="dl">дней</div></div>
       <div class="cell"><div class="num" id="h">--</div><div class="lbl" id="hl">часов</div></div>
       <div class="cell"><div class="num" id="m">--</div><div class="lbl" id="ml">минут</div></div>
       <div class="cell"><div class="num" id="s">--</div><div class="lbl" id="sl">секунд</div></div>
     </div>
-    <a class="btn go" href="https://buy.stripe.com/00w8wR5H30IHerQ7GMbbG10">🎁 Забрать Premium</a>
+    <a class="btn go" href="https://buy.stripe.com/00w8wR5H30IHerQ7GMbbG10">Забрать Premium за 198 zł</a>
     <p class="pay">BLIK, карта, Apple Pay, Klarna, Revolut</p>
   </section>
-
-  <div class="voice">
-    <button class="play" id="play" aria-label="Слушать голосовое"><svg viewBox="0 0 24 24"><path id="ic" d="M7 4l14 8-14 8z"/></svg></button>
-    <div class="vb">
-      <p class="vt">Почему важнее говорить, а не учить</p>
-      <div class="wave" id="wave"></div>
-      <p class="vd" id="vd">Голосовое от Михаила, 1:40</p>
-    </div>
-  </div>
 
   <h2>Что внутри программы</h2>
   <div class="tabs" role="tablist">
@@ -133,35 +131,51 @@ p{margin:0}
     <li><b>Куратор</b> подстраивает занятия под твои цели и график</li>
     <li><b>Контроль прогресса</b> и прямая связь со мной</li>
   </ul>
-  <button class="prov" id="prov"><span><img src="ng_prov.jpg" alt=""><svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></svg></span><span><b>Послушай настоящую проверку</b><em>Патриция разбирает голосовые ученицы, 58 секунд</em></span></button>
 
-  <h2>Бонусы</h2>
-  <div class="bon" id="bon"></div>
+  <h2>Так носитель проверяет твои голосовые</h2>
+  <button class="prov2" id="prov" aria-label="Смотреть проверку"><img src="otz/kurator.jpg" alt="Куратор Патриция разбирает голосовое"><svg class="pl" viewBox="0 0 24 24"><path d="M5 2l17 10L5 22z"/></svg></button>
 
-  <h2>Мои ученики сдали экзамен</h2>
+  <section class="gifts">
+    <h2>Подарки к программе</h2>
+    <p>Всё это уже входит в 198 zł</p>
+    <div class="big" id="big"></div>
+    <div class="bon" id="bon"></div>
+  </section>
+
+  <h2>Отзывы учеников</h2>
+  <p class="note">С программы и с личных занятий со мной. Нажми на кружочек.</p>
+  <div class="strip cir" id="cir"></div>
+  <h3>Как было и как стало</h3>
+  <div class="strip reel" id="reel"></div>
+  <h3>Голосовые</h3>
+  <div id="vo"></div>
+  <h3>Сдали экзамен</h3>
   <div class="ex" id="ex">
-    <button><img src="ng_ex1.jpg" alt="Экзамен B1 сдан на 94%"><b>B1, 94%</b></button>
-    <button><img src="ng_ex2.jpg" alt="Государственный экзамен B2 сдан на 79%"><b>B2, 79%</b></button>
-    <button><img src="ng_ex5.jpg" alt="Отзыв ученицы: экзамен TELC B1 сдан"><b>TELC B1</b></button>
-    <button><img src="ng_ex4.jpg" alt="Сертификат TELC B2"><b>TELC B2</b></button>
-    <button><img src="ng_ex3.jpg" alt="Государственный сертификат B1"><b>B1, сертификат</b></button>
+    <button><img loading="lazy" src="ng_ex1.jpg" alt="Экзамен B1 сдан на 94%"><b>B1, 94%</b></button>
+    <button><img loading="lazy" src="ng_ex2.jpg" alt="Государственный экзамен B2 сдан на 79%"><b>B2, 79%</b></button>
+    <button><img loading="lazy" src="ng_ex5.jpg" alt="Отзыв ученицы: экзамен TELC B1 сдан"><b>TELC B1</b></button>
+    <button><img loading="lazy" src="ng_ex4.jpg" alt="Сертификат TELC B2"><b>TELC B2</b></button>
+    <button><img loading="lazy" src="ng_ex3.jpg" alt="Государственный сертификат B1"><b>B1, сертификат</b></button>
   </div>
+  <h3>Сообщения</h3>
+  <div class="strip txt" id="txt"></div>
 
   <section class="gar">
-    <h2>Гарантия: верну 100% денег</h2>
-    <p>Весь твой риск я беру на себя. Если не почувствуешь результата, напиши мне <a href="https://t.me/plkowski">@plkowski</a>, и я верну все деньги в течение одного рабочего дня. На первом, втором или на последнем уроке.</p>
+    <h2>Гарантия 14 дней: верну 100% денег</h2>
+    <p>Дошёл до 5-го, 7-го или последнего урока и не чувствуешь результата? Напиши мне <a href="https://t.me/plkowski">@plkowski</a> в течение 14 дней после оплаты, и я верну всё до злотого.</p>
   </section>
 
   <section class="last">
     <div class="pr"><s>743 zł</s><b>198 zł</b></div>
-    <a class="btn go" id="go2" href="https://buy.stripe.com/00w8wR5H30IHerQ7GMbbG10">🎁 Забрать Premium</a>
+    <p>До Нового года <b id="bt2"></b></p>
+    <a class="btn go" id="go2" href="https://buy.stripe.com/00w8wR5H30IHerQ7GMbbG10">Забрать Premium</a>
   </section>
 </main>
 <div class="bar" id="bar"><div><span>До Нового года<b id="bt"></b></span><a class="btn go" href="https://buy.stripe.com/00w8wR5H30IHerQ7GMbbG10">Забрать за 198 zł</a></div></div>
 <div class="lb" id="lb"><button aria-label="Закрыть">×</button><div id="lbc"></div></div>
 <div class="over">🎆 <b>С Новым годом!</b><br><br>Цена 198 zł закончилась вместе со старым годом.<br>Хочешь заниматься? Напиши мне в Telegram: <a href="https://t.me/plkowski">@plkowski</a></div>
 </div>
-<audio id="au" src="ng_golos.mp3" preload="none"></audio>
+<audio id="au" preload="none"></audio>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 (function(){
@@ -180,28 +194,46 @@ p{margin:0}
     $('d').textContent=d;$('h').textContent=h;$('m').textContent=m;$('s').textContent=s;
     $('dl').textContent=w(d,'день','дня','дней');$('hl').textContent=w(h,'час','часа','часов');
     $('ml').textContent=w(m,'минута','минуты','минут');$('sl').textContent=w(s,'секунда','секунды','секунд');
-    $('bt').textContent=(d*24+h)+':'+p(m)+':'+p(s);
+    $('bt').textContent=$('bt2').textContent=(d*24+h)+':'+p(m)+':'+p(s);
     return true;
   }
-  /* голосовое */
-  var au=$('au'),wave=$('wave'),W=[53,42,52,52,33,56,33,50,35,50,52,49,50,28,25,57,57,73,54,98,55,37,72,55,67,48,54,61,46,64,33,57,25,76,25,78,58,60,63,62,49,68,100,31],DUR=100;
-  wave.innerHTML=W.map(function(v){return '<i style="height:'+v+'%"></i>'}).join('');
-  function t2(x){x=Math.floor(x);return Math.floor(x/60)+':'+p(x%60)}
-  function paint(){var k=au.currentTime/(au.duration||DUR)*W.length;[].forEach.call(wave.children,function(e,i){e.className=i<k?'on':''});$('vd').textContent=au.currentTime?t2(au.currentTime)+' / 1:40':'Голосовое от Михаила, 1:40'}
-  function icon(){$('ic').setAttribute('d',au.paused?'M7 4l14 8-14 8z':'M6 4h4v16H6zM14 4h4v16h-4z');$('play').setAttribute('aria-label',au.paused?'Слушать голосовое':'Пауза')}
-  $('play').onclick=function(){if(au.paused){var r=au.play();if(r&&r.catch)r.catch(icon)}else au.pause()};
-  au.onplay=au.onpause=icon;au.ontimeupdate=paint;au.onended=function(){au.currentTime=0;icon();paint()};
-  wave.onclick=function(e){if(!au.duration)return $('play').click();var r=wave.getBoundingClientRect();au.currentTime=(e.clientX-r.left)/r.width*au.duration;paint()};
+  var au=$('au'),PL='<svg class="pl" viewBox="0 0 24 24"><path d="M5 2l17 10L5 22z"/></svg>';
+  /* картинки подарков: один стиль, золото на зелёном */
+  function I(b){return '<svg viewBox="0 0 96 96" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b8"/><stop offset=".5" stop-color="#ffd76a"/><stop offset="1" stop-color="#f09a24"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3fae84"/><stop offset="1" stop-color="#1a644a"/></linearGradient></defs><rect x="2" y="2" width="92" height="92" rx="26" fill="url(#g2)"/><path d="M2 40V28A26 26 0 0 1 28 2h40a26 26 0 0 1 26 26v4C62 24 30 26 2 40z" fill="#fff" opacity=".13"/><ellipse cx="48" cy="82" rx="26" ry="4" fill="#062018" opacity=".35"/>'+b+'</svg>'}
+  var G='fill="url(#g1)"',K='fill="#0c3a2b"',S='fill="none" stroke="#0c3a2b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"',C='fill="#fffaf0"';
+  var IC={
+    cal:I('<rect x="18" y="22" width="60" height="56" rx="11" '+C+'/><path d="M18 40v-7a11 11 0 0 1 11-11h38a11 11 0 0 1 11 11v7z" '+G+'/><rect x="30" y="15" width="7" height="15" rx="3.5" '+K+'/><rect x="59" y="15" width="7" height="15" rx="3.5" '+K+'/><text x="48" y="66" text-anchor="middle" font-size="25" font-weight="800" font-family="-apple-system,Roboto,sans-serif" fill="#0c3a2b">365</text>'),
+    dict:I('<path d="M27 26a7 7 0 0 1 7-7h31a4 4 0 0 1 4 4v50a4 4 0 0 1-4 4H34a7 7 0 0 1-7-7z" '+G+'/><path d="M27 70a7 7 0 0 1 7-7h35v10a4 4 0 0 1-4 4H34a7 7 0 0 1-7-7z" '+C+'/><path d="M36 48V43a12 12 0 0 1 24 0v5" '+S+'/><rect x="32" y="44" width="9" height="13" rx="4.5" '+K+'/><rect x="55" y="44" width="9" height="13" rx="4.5" '+K+'/>'),
+    lib:I('<rect x="17" y="32" width="62" height="44" rx="9" '+G+'/><path d="M17 41l3-14 57-9 2 13z" '+C+'/><path d="M32 25l5 12M48 22.500l5 12M64 20l5 11" '+S+'/><circle cx="48" cy="58" r="13" '+C+'/><path d="M44 51.500l11 6.500-11 6.500z" '+K+'/>'),
+    cert:I('<rect x="15" y="20" width="66" height="46" rx="8" '+C+'/><path d="M26 33h30M26 42h22M26 51h15" '+S+'/><path d="M55 60l-4 21 11-6 11 6-4-21z" fill="#e4572e"/><circle cx="62" cy="55" r="14" '+G+'/><path d="M56 55l4.500 4.500 8-9" '+S+'/>'),
+    exam:I('<rect x="24" y="17" width="45" height="60" rx="8" '+C+'/><path d="M34 32l3 3 5-6M34 47l3 3 5-6M34 62l3 3 5-6M50 33h10M50 48h10" '+S+'/><path d="M53 73l3-12 20-20 9 9-20 20z" '+G+'/><path d="M53 73l3-12 9 9z" '+K+'/>'),
+    idi:I('<path d="M17 31a10 10 0 0 1 10-10h32a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10H39L27 68V57a10 10 0 0 1-10-10z" '+G+'/><path d="M39 63h22l10 10V63a8 8 0 0 0 8-8V43a8 8 0 0 0-6-7.800V47a14 14 0 0 1-14 14H41z" '+C+'/><path d="M29 34h28M29 44h18" '+S+'/>')
+  };
+  $('big').innerHTML=IC.cal+'<div><b>365 дней доступа</b><span>вместо <s>90 дней</s>. Проходи в своём темпе и возвращайся к любому уроку</span></div>';
+  /* отзывы */
+  var CI=[['kira','Кира','сдала B2'],['igor','Игорь','стал тренером в Польше'],['slyshu','Взяла Premium','«Теперь я слышу ошибки»'],['artem','Артём','«Это революция»'],['katya','Катя','B1 на 94%'],['b279','Сдал B2','госэкзамен, 79%'],['tatiana','Татьяна','«Почувствовала уверенность»'],['andrej','Андрей','свободно говорит по-польски'],['rostislav','Ростислав','заговорил за 21 урок'],['maryna','Марина','«Почувствовала прогресс»'],['alex84','Александр','B1 на 84 балла'],['telcb2','Сдал TELC B2','отзыв на польском'],['ukr','Premium','«Куратор просто золото»'],['dva','Прошла 2 уровня','отзыв на польском'],['sport','Пишет статьи','для польских изданий'],['oleg','Олег','«Много чёткой информации»'],['a2','Закончила A2','«Всё доступно и понятно»'],['pereezd','Переехал','«Польский реально помог»'],['chetvert','4-й язык','«Пошёл прогресс»'],['boroda','Ученик','«Всё реально огонь»'],['andrzej','Анджей','отзыв на польском'],['orange','Ученик','«Карманный помощник»'],['legko','Ученица','«Максимально легко»'],['lichno','Ученик','«Очень доволен»']];
+  $('cir').innerHTML=CI.map(function(c){return '<button><i><img loading="lazy" src="otz/'+c[0]+'.jpg" alt=""></i>'+PL+'<b>'+c[1]+'</b>'+c[2]+'</button>'}).join('');
+  $('reel').innerHTML=[1,3,4,5,6,2].map(function(n){return '<button data-n="'+n+'" aria-label="Смотреть отзыв"><img loading="lazy" src="otz/r'+n+'.jpg" alt="">'+PL+'</button>'}).join('');
+  $('txt').innerHTML=[1,2,3,4,5,6,7,8,9,10,11,12].map(function(n){return '<button><img loading="lazy" src="otz/t'+n+'.jpg" alt="Сообщение ученика"></button>'}).join('');
+  var VO=[['yana','Яна','«Теперь я не боюсь говорить»'],['valya','Валя','«Акцент практически ушёл»'],['ivan','Иван','«Язык развязался прямо во время программы»'],['ilya','Илья','«Мне теперь легче общаться на работе»'],['maria','Мария','«Я сразу ощутила результат»'],['maksim','Максим','«Обратная связь помогла понять мои ошибки»'],['svetlana','Светлана','«Выходила с уроков заряженной, а не уставшей»'],['olga','Ольга','«Это просто находка»'],['danil','Даниил','«Начал правильнее говорить по-польски»'],['nastya','Настя','«С первых уроков поняла, что всё не так сложно»'],['irina','Ирина','«На вес золота»']],cur=-1;
+  function p1(on){return on?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4l14 8-14 8z'}
+  $('vo').innerHTML=VO.map(function(v,i){return '<button class="vo"'+(i>3?' hidden':'')+'><i><svg viewBox="0 0 24 24"><path d="'+p1()+'"/></svg></i><span><b>'+v[2]+'</b>'+v[1]+'<u></u></span></button>'}).join('')+'<button class="more">Ещё '+(VO.length-4)+' голосовых</button>';
+  var VB=all('.vo');
+  function ic(){VB.forEach(function(b,i){b.querySelector('path').setAttribute('d',p1(i==cur&&!au.paused))})}
+  VB.forEach(function(b,i){b.onclick=function(){if(cur!=i){if(cur>=0)VB[cur].querySelector('u').style.setProperty('--p','0%');cur=i;au.src='otz/'+VO[i][0]+'.mp3'}if(au.paused){var r=au.play();if(r&&r.catch)r.catch(ic)}else au.pause()}});
+  au.onplay=au.onpause=ic;au.onended=function(){au.currentTime=0;ic()};
+  au.ontimeupdate=function(){if(cur>=0&&au.duration)VB[cur].querySelector('u').style.setProperty('--p',au.currentTime/au.duration*100+'%')};
+  document.querySelector('.more').onclick=function(){VB.forEach(function(b){b.hidden=false});this.remove()};
   /* уровни: цифры из карточек тарифов */
   var L=[
     {n:[['21','урок'],['19+ ч','говоришь вслух'],['540','голосовых упражнений'],['340','интерактивных тестов'],['14','видео по грамматике'],['50 + 50','аудио и письменных заданий']],b:[]},
-    {n:[['21','урок'],['19+ ч','говоришь вслух'],['460','голосовых упражнений'],['520','интерактивных тестов'],['10','видео по грамматике'],['280 + 30','аудио и письменных заданий']],b:['📝 Пробный экзамен B1','💬 Сборник идиом и выражений']},
-    {n:[['30','уроков'],['20+ ч','говоришь вслух'],['680','голосовых упражнений'],['500','интерактивных тестов'],['40 ч','длится программа'],['30','письменных заданий']],b:['📝 Подготовка к экзамену']}
-  ],B=['📅 365 дней доступа ко всем урокам','🎧 Польский аудиословарь','🎬 Библиотека книг, фильмов и сериалов','🏅 Именной сертификат'];
+    {n:[['21','урок'],['19+ ч','говоришь вслух'],['460','голосовых упражнений'],['520','интерактивных тестов'],['10','видео по грамматике'],['280 + 30','аудио и письменных заданий']],b:[['exam','Пробный экзамен B1'],['idi','Сборник идиом и выражений']]},
+    {n:[['30','уроков'],['20+ ч','говоришь вслух'],['680','голосовых упражнений'],['500','интерактивных тестов'],['40 ч','длится программа'],['30','письменных заданий']],b:[['exam','Подготовка к экзамену']]}
+  ],B=[['dict','Польский аудиословарь'],['lib','Библиотека книг, фильмов и сериалов'],['cert','Именной сертификат']];
   function lvl(i){
     all('.tabs button').forEach(function(b,k){b.setAttribute('aria-selected',k==i)});
     $('nums').innerHTML=L[i].n.map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('');
-    $('bon').innerHTML=L[i].b.concat(B).map(function(x){return '<div>'+x+'</div>'}).join('');
+    $('bon').innerHTML=L[i].b.concat(B).map(function(x){return '<div>'+IC[x[0]]+x[1]+'</div>'}).join('');
   }
   all('.tabs button').forEach(function(b,i){b.onclick=function(){lvl(i)}});lvl(0);
   /* просмотр фото и видео */
@@ -209,8 +241,10 @@ p{margin:0}
   function closeLb(){$('lbc').innerHTML='';$('lb').className='lb'}
   $('lb').onclick=function(e){if(e.target.tagName!='VIDEO')closeLb()};
   document.addEventListener('keydown',function(e){if(e.key=='Escape')closeLb()});
-  $('prov').onclick=function(){openLb('<video src="proverka.mp4" poster="ng_prov.jpg" controls autoplay playsinline></video>')};
-  all('#ex button').forEach(function(b){b.onclick=function(){openLb(b.querySelector('img').outerHTML)}});
+  $('prov').onclick=function(){openLb('<video src="otz/kurator.mp4" poster="otz/kurator.jpg" controls autoplay playsinline></video>')};
+  all('#cir button').forEach(function(b,i){b.onclick=function(){openLb('<video class="round" src="otz/'+CI[i][0]+'.mp4" poster="otz/'+CI[i][0]+'.jpg" autoplay playsinline></video><p class="lbt"><b>'+CI[i][1]+'</b><br>'+CI[i][2]+'</p>');var v=$('lbc').firstChild;v.onclick=function(){v.paused?v.play():v.pause()};v.onended=closeLb}});
+  all('#reel button').forEach(function(b){b.onclick=function(){openLb('<video src="otz/r'+b.dataset.n+'.mp4" poster="otz/r'+b.dataset.n+'.jpg" controls autoplay playsinline></video>')}});
+  all('#ex button,#txt button').forEach(function(b){b.onclick=function(){openLb(b.querySelector('img').outerHTML)}});
   /* оплата */
   all('.go').forEach(function(g){g.onclick=function(e){
     if(!tick()){e.preventDefault();return}
