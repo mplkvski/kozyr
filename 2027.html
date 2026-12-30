@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Польский вслух · Premium за 198 zł</title>
+<meta property="og:title" content="Польский вслух · Premium за 198 zł"><meta property="og:description" content="Только до Нового года">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#0a1a16}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;color:#fff;overflow-x:hidden}
+#ng{position:relative;min-height:100vh;padding:26px 18px 34px;display:flex;flex-direction:column;align-items:center;text-align:center;
+background:radial-gradient(120% 55% at 50% 0%,#1d6b52 0%,#0f2f27 55%,#0a1a16 100%)}
+#snow{position:fixed;inset:0;pointer-events:none;width:100%;height:100%}
+#ng>*:not(#snow){position:relative}
+.tag{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#a9dcc8;margin-bottom:10px}
+h1{font-size:27px;line-height:1.2;margin:0 0 6px;font-weight:800}
+.lvl{font-size:15px;color:#cfeadf;margin:0 0 16px}
+.price{display:flex;gap:14px;align-items:baseline;justify-content:center;margin:0 0 20px}
+.price s{font-size:23px;color:#8fb5a7}.price b{font-size:50px;line-height:1;font-weight:800;color:#ffd76a}
+.cap{font-size:14px;color:#cfeadf;margin:0 0 10px}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:350px;margin-bottom:22px}
+.cell{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:15px;padding:13px 0 9px}
+.num{font-size:35px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.lbl{font-size:12px;color:#a9dcc8;margin-top:6px}
+.btn{display:block;width:100%;max-width:350px;border-radius:15px;padding:18px;font-size:18px;font-weight:800;color:#2a1b00;text-decoration:none;
+background:linear-gradient(90deg,#ffd76a,#ffb03b);box-shadow:0 10px 30px rgba(255,176,59,.35);animation:p 2s infinite}
+@keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.after{font-size:14px;line-height:1.45;color:#cfeadf;max-width:330px;margin:12px 0 22px}
+ul{list-style:none;padding:0;margin:0;width:100%;max-width:350px;text-align:left}
+li{background:rgba(255,255,255,.06);border-radius:12px;padding:12px 14px;margin-bottom:8px;font-size:15px;line-height:1.4}
+.urgent .num{color:#ffb03b}
+.over{display:none;font-size:18px;line-height:1.5;max-width:320px;margin-top:20px}
+.closed .live{display:none!important}.closed .over{display:block}
+@media (prefers-reduced-motion:reduce){.btn{animation:none}#snow{display:none}}
+</style></head><body>
+<div id="ng">
+  <canvas id="snow"></canvas>
+  <div class="tag">🎄 Польский вслух</div>
+  <h1>Premium на любой уровень</h1>
+  <p class="lvl live">A1-A2, A2-B1 или B1-B2</p>
+  <div class="price live"><s>743 zł</s><b>198 zł</b></div>
+  <p class="cap live">До Нового года осталось</p>
+  <div class="clock live">
+    <div class="cell"><div class="num" id="d">--</div><div class="lbl" id="dl">дней</div></div>
+    <div class="cell"><div class="num" id="h">--</div><div class="lbl" id="hl">часов</div></div>
+    <div class="cell"><div class="num" id="m">--</div><div class="lbl" id="ml">минут</div></div>
+    <div class="cell"><div class="num" id="s">--</div><div class="lbl" id="sl">секунд</div></div>
+  </div>
+  <a class="btn live" id="go" href="https://buy.stripe.com/00w8wR5H30IHerQ7GMbbG10">🎁 Забрать Premium за 198 zł</a>
+  <p class="after live">После оплаты откроется Telegram. Нажми «Старт» и выбери свой уровень.</p>
+  <ul class="live">
+    <li>🎧 <b>Носитель проверяет</b> каждое твоё задание</li>
+    <li>🗣 <b>Обратная связь</b>: что исправить и как сказать правильно</li>
+    <li>💬 <b>Чат с кураторами</b>: вопросы в любое время</li>
+    <li>⏰ <b>365 дней доступа</b></li>
+  </ul>
+  <div class="over">🎆 <b>С Новым годом!</b><br><br>Цена 198 zł закончилась вместе со старым годом.<br>Хочешь заниматься? Напиши мне в Telegram: <a href="https://t.me/plkowski" style="color:#ffd76a">@plkowski</a></div>
+</div>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script>
+(function(){
+  var END=Date.UTC(2026,11,31,23,0,0); /* 1 января 2027, 00:00 по Варшаве, одинаково для всех */
+  var off=0, tg=window.Telegram&&Telegram.WebApp, root=document.getElementById('ng'), go=document.getElementById('go');
+  if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#1d6b52');tg.setBackgroundColor('#0a1a16')}catch(e){}}
+  function $(i){return document.getElementById(i)}
+  function w(n,a,b,c){var x=n%100,y=n%10;return x>10&&x<20?c:y==1?a:y>1&&y<5?b:c}
+  function tick(){
+    var l=Math.floor((END-Date.now()-off)/1000);
+    if(l<=0){root.className='closed';return false}
+    root.className=l<3600?'urgent':'';
+    var d=Math.floor(l/86400),h=Math.floor(l%86400/3600),m=Math.floor(l%3600/60),s=l%60;
+    $('d').textContent=d;$('h').textContent=h;$('m').textContent=m;$('s').textContent=s;
+    $('dl').textContent=w(d,'день','дня','дней');$('hl').textContent=w(h,'час','часа','часов');
+    $('ml').textContent=w(m,'минута','минуты','минут');$('sl').textContent=w(s,'секунда','секунды','секунд');
+    return true;
+  }
+  /* сверка с часами сервера, если на телефоне сбито время */
+  try{fetch(location.pathname+'?t='+Date.now(),{method:'HEAD',cache:'no-store'}).then(function(r){var t=Date.parse(r.headers.get('date'));if(t&&Math.abs(t-Date.now())>60000){off=t-Date.now();tick()}}).catch(function(){})}catch(e){}
+  tick();setInterval(tick,1000);
+  go.onclick=function(e){
+    if(!tick()){e.preventDefault();return}
+    if(tg&&tg.initData&&tg.openLink){e.preventDefault();tg.openLink(go.href)}
+  };
+  var c=$('snow'),x=c.getContext('2d'),f=[];
+  function size(){c.width=innerWidth;c.height=innerHeight}
+  size();addEventListener('resize',size);
+  for(var i=0;i<38;i++)f.push({x:Math.random(),y:Math.random(),r:1+Math.random()*2,v:.0004+Math.random()*.0009});
+  (function draw(){x.clearRect(0,0,c.width,c.height);x.fillStyle='rgba(255,255,255,.5)';f.forEach(function(p){p.y+=p.v;if(p.y>1){p.y=0;p.x=Math.random()}x.beginPath();x.arc(p.x*c.width,p.y*c.height,p.r,0,7);x.fill()});requestAnimationFrame(draw)})();
+})();
+</script>
+</body></html>
