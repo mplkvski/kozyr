@@ -59,7 +59,6 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
 .cir img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02)}
 .cir b{display:block;font-size:14px;color:#fff}
 .pl{position:absolute;left:50%;top:50%;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;background:rgba(0,0,0,.5);padding:9px 8px 9px 10px;fill:#fff}
-.reel button{position:relative;width:150px}.reel img{width:150px;height:267px;object-fit:cover;border-radius:16px;display:block}
 .txt img{height:210px;width:auto;border-radius:14px;display:block}
 .vo{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#174a3b;border-radius:16px;padding:10px 12px;margin-bottom:7px}
 .vo i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--gold);display:grid;place-items:center}.vo i svg{width:19px;height:19px;fill:#2a1b00}
@@ -145,8 +144,6 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   <h2>Отзывы учеников</h2>
   <p class="note">С программы и с личных занятий со мной. Нажми на кружочек.</p>
   <div class="strip cir" id="cir"></div>
-  <h3>Как было и как стало</h3>
-  <div class="strip reel" id="reel"></div>
   <h3>Голосовые</h3>
   <div id="vo"></div>
   <h3>Сдали экзамен</h3>
@@ -211,9 +208,8 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   };
   $('big').innerHTML=IC.cal+'<div><b>365 дней доступа</b><span>вместо <s>90 дней</s>. Проходи в своём темпе и возвращайся к любому уроку</span></div>';
   /* отзывы */
-  var CI=[['kira','Кира','сдала B2'],['igor','Игорь','стал тренером в Польше'],['slyshu','Взяла Premium','«Теперь я слышу ошибки»'],['artem','Артём','«Это революция»'],['katya','Катя','B1 на 94%'],['b279','Сдал B2','госэкзамен, 79%'],['tatiana','Татьяна','«Почувствовала уверенность»'],['andrej','Андрей','свободно говорит по-польски'],['rostislav','Ростислав','заговорил за 21 урок'],['maryna','Марина','«Почувствовала прогресс»'],['alex84','Александр','B1 на 84 балла'],['telcb2','Сдал TELC B2','отзыв на польском'],['ukr','Premium','«Куратор просто золото»'],['dva','Прошла 2 уровня','отзыв на польском'],['sport','Пишет статьи','для польских изданий'],['oleg','Олег','«Много чёткой информации»'],['a2','Закончила A2','«Всё доступно и понятно»'],['pereezd','Переехал','«Польский реально помог»'],['chetvert','4-й язык','«Пошёл прогресс»'],['boroda','Ученик','«Всё реально огонь»'],['andrzej','Анджей','отзыв на польском'],['orange','Ученик','«Карманный помощник»'],['legko','Ученица','«Максимально легко»'],['lichno','Ученик','«Очень доволен»']];
+  var CI=[['kira','Кира','сдала B2'],['igor','Игорь','стал тренером в Польше'],['edvin','Эдвин','«Всем большая рекомендация»'],['slyshu','Взяла Premium','«Теперь я слышу ошибки»'],['artem','Артём','«Это революция»'],['katya','Катя','B1 на 94%'],['b279','Сдал B2','госэкзамен, 79%'],['tatiana','Татьяна','«Почувствовала уверенность»'],['andrej','Андрей','свободно говорит по-польски'],['rostislav','Ростислав','заговорил за 21 урок'],['maryna','Марина','«Почувствовала прогресс»'],['alex84','Александр','B1 на 84 балла'],['telcb2','Сдал TELC B2','отзыв на польском'],['ukr','Premium','«Куратор просто золото»'],['dva','Прошла 2 уровня','отзыв на польском'],['sport','Пишет статьи','для польских изданий'],['oleg','Олег','«Много чёткой информации»'],['a2','Закончила A2','«Всё доступно и понятно»'],['pereezd','Переехал','«Польский реально помог»'],['chetvert','4-й язык','«Пошёл прогресс»'],['boroda','Ученик','«Всё реально огонь»'],['andrzej','Анджей','отзыв на польском'],['orange','Ученик','«Карманный помощник»'],['legko','Ученица','«Максимально легко»'],['lichno','Ученик','«Очень доволен»']];
   $('cir').innerHTML=CI.map(function(c){return '<button><i><img loading="lazy" src="otz/'+c[0]+'.jpg" alt=""></i>'+PL+'<b>'+c[1]+'</b>'+c[2]+'</button>'}).join('');
-  $('reel').innerHTML=[1,3,4,5,6,2].map(function(n){return '<button data-n="'+n+'" aria-label="Смотреть отзыв"><img loading="lazy" src="otz/r'+n+'.jpg" alt="">'+PL+'</button>'}).join('');
   $('txt').innerHTML=[1,2,3,4,5,6,7,8,9,10,11,12].map(function(n){return '<button><img loading="lazy" src="otz/t'+n+'.jpg" alt="Сообщение ученика"></button>'}).join('');
   var VO=[['yana','Яна','«Теперь я не боюсь говорить»'],['valya','Валя','«Акцент практически ушёл»'],['ivan','Иван','«Язык развязался прямо во время программы»'],['ilya','Илья','«Мне теперь легче общаться на работе»'],['maria','Мария','«Я сразу ощутила результат»'],['maksim','Максим','«Обратная связь помогла понять мои ошибки»'],['svetlana','Светлана','«Выходила с уроков заряженной, а не уставшей»'],['olga','Ольга','«Это просто находка»'],['danil','Даниил','«Начал правильнее говорить по-польски»'],['nastya','Настя','«С первых уроков поняла, что всё не так сложно»'],['irina','Ирина','«На вес золота»']],cur=-1;
   function p1(on){return on?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4l14 8-14 8z'}
@@ -243,7 +239,6 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   document.addEventListener('keydown',function(e){if(e.key=='Escape')closeLb()});
   $('prov').onclick=function(){openLb('<video src="otz/kurator.mp4" poster="otz/kurator.jpg" controls autoplay playsinline></video>')};
   all('#cir button').forEach(function(b,i){b.onclick=function(){openLb('<video class="round" src="otz/'+CI[i][0]+'.mp4" poster="otz/'+CI[i][0]+'.jpg" autoplay playsinline></video><p class="lbt"><b>'+CI[i][1]+'</b><br>'+CI[i][2]+'</p>');var v=$('lbc').firstChild;v.onclick=function(){v.paused?v.play():v.pause()};v.onended=closeLb}});
-  all('#reel button').forEach(function(b){b.onclick=function(){openLb('<video src="otz/r'+b.dataset.n+'.mp4" poster="otz/r'+b.dataset.n+'.jpg" controls autoplay playsinline></video>')}});
   all('#ex button,#txt button').forEach(function(b){b.onclick=function(){openLb(b.querySelector('img').outerHTML)}});
   /* оплата */
   all('.go').forEach(function(g){g.onclick=function(e){
