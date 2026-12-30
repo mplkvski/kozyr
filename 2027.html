@@ -131,6 +131,9 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
     <li><b>Контроль прогресса</b> и прямая связь со мной</li>
   </ul>
 
+  <h2>Так проходит урок</h2>
+  <button class="prov2" id="urok" aria-label="Смотреть, как проходит урок"><img src="otz/urok.jpg" alt="Урок на экране телефона: задание, голосовое и разбор носителя"><svg class="pl" viewBox="0 0 24 24"><path d="M5 2l17 10L5 22z"/></svg></button>
+
   <h2>Так носитель проверяет твои голосовые</h2>
   <button class="prov2" id="prov" aria-label="Смотреть проверку"><img src="otz/kurator.jpg" alt="Куратор Патриция разбирает голосовое"><svg class="pl" viewBox="0 0 24 24"><path d="M5 2l17 10L5 22z"/></svg></button>
 
@@ -237,6 +240,7 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   function closeLb(){$('lbc').innerHTML='';$('lb').className='lb'}
   $('lb').onclick=function(e){if(e.target.tagName!='VIDEO')closeLb()};
   document.addEventListener('keydown',function(e){if(e.key=='Escape')closeLb()});
+  $('urok').onclick=function(){openLb('<video src="otz/urok.mp4" poster="otz/urok.jpg" controls autoplay playsinline></video>')};
   $('prov').onclick=function(){openLb('<video src="otz/kurator.mp4" poster="otz/kurator.jpg" controls autoplay playsinline></video>')};
   all('#cir button').forEach(function(b,i){b.onclick=function(){openLb('<video class="round" src="otz/'+CI[i][0]+'.mp4" poster="otz/'+CI[i][0]+'.jpg" autoplay playsinline></video><p class="lbt"><b>'+CI[i][1]+'</b><br>'+CI[i][2]+'</p>');var v=$('lbc').firstChild;v.onclick=function(){v.paused?v.play():v.pause()};v.onended=closeLb}});
   all('#ex button,#txt button').forEach(function(b){b.onclick=function(){openLb(b.querySelector('img').outerHTML)}});
