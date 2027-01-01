@@ -181,6 +181,12 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   var q=new URLSearchParams(location.search),t0=parseInt(q.get('t')||'0',10),END=(parseInt(q.get('end')||'0',10)||(t0?t0+86400:Math.floor(Date.now()/1000)+86400))*1000;
   var off=0,tg=window.Telegram&&Telegram.WebApp,root=document.getElementById('ng');
   function $(i){return document.getElementById(i)}
+  /* p=432: цена для тех, кто был в боте до 2027 года */
+  if(q.get('p')=='432'){
+    [].forEach.call(document.querySelectorAll('.go'),function(g){g.href='https://buy.stripe.com/bJe3cxb1n9fd6ZoaSYbbG0S'});
+    var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nd;
+    while(nd=tw.nextNode())nd.nodeValue=nd.nodeValue.replace(/389 zł/g,'432 zł').replace(/789 zł/g,'892 zł');
+  }
   function all(q){return [].slice.call(document.querySelectorAll(q))}
   if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#2b3a8f');tg.setBackgroundColor('#0d0f1a')}catch(e){}}
   function w(n,a,b,c){var x=n%100,y=n%10;return x>10&&x<20?c:y==1?a:y>1&&y<5?b:c}
