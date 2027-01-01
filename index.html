@@ -93,22 +93,69 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
 :focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.bar{transition:none}}
 [hidden]{display:none!important}
-</style></head><body>
+:root{--bg:#000;--ink:#f5f6fa;--mut:#9ba3bd;--line:rgba(255,255,255,.1);--card:#14161d;--sel:#2b2e39;--acc:#f0c75e;--accink:#1d1603;--tick:#f0c75e}
+.photo{position:relative;margin:-6px -22px -22px;height:318px;overflow:hidden}.photo img{width:278px;height:331px;display:block;margin:0 auto;clip-path:inset(0 0 18px);-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,#000 92%)}
+.first .brand{margin-bottom:0;position:relative;z-index:1}h1,.lead{position:relative}.first .lead{margin-bottom:24px}
+/* ===== спокойная версия ===== */
+html,body{background:var(--bg)}body{color:var(--ink)}
+#ng{--gold:var(--acc);--soft:var(--mut);--dim:var(--mut);background:var(--bg)}
+.wrap{padding:28px 22px calc(112px + env(safe-area-inset-bottom))}
+h1{font-size:36px;line-height:1.06;font-weight:700;letter-spacing:-.025em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.15;font-weight:700;letter-spacing:-.015em;margin:60px 0 18px;text-wrap:balance}
+h3{font-size:17px;font-weight:600;margin:34px 0 14px}
+.first{text-align:left;padding:0}
+.brand{font-size:15px;font-weight:600;color:var(--mut);margin-bottom:44px}
+.lead{font-size:18px;line-height:1.42;color:var(--mut);margin-bottom:36px;max-width:19em}
+.pr{justify-content:flex-start;gap:14px;margin-bottom:20px}
+.pr b{font-size:54px;font-weight:700;color:var(--ink);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.pr s{font-size:22px;color:var(--mut);text-decoration-thickness:1.5px}
+.btn{border-radius:14px;padding:18px 10px;font-weight:700;background:var(--acc);color:var(--accink);box-shadow:none}
+.left{font-size:15px;color:var(--mut);margin-top:16px}.left b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.tabs{background:var(--card);padding:3px;border-radius:12px;margin-bottom:8px}
+.tabs button{border-radius:10px;font-weight:600;color:var(--mut)}.tabs small{color:inherit}
+.tabs button[aria-selected=true]{background:var(--sel);color:var(--ink)}.tabs button[aria-selected=true] small{color:var(--mut)}
+.nums{display:block}.nums div{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:baseline;gap:16px;background:none;border-radius:0;padding:14px 0;border-bottom:1px solid var(--line)}
+.nums div:last-child{border:0}.nums span{font-size:16px;color:var(--mut)}.nums span:first-letter{text-transform:uppercase}
+.nums b{font-size:19px;color:var(--ink);font-weight:600;margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.list li{padding:14px 0 14px 32px;color:var(--mut);border-color:var(--line);font-size:16px;line-height:1.4}.list li b{color:var(--ink);font-weight:600}
+.list li:before{display:none}.list li:after{left:5px;top:17px;width:5px;height:10px;border-color:var(--tick);border-width:0 2px 2px 0}
+.prov2{border:0;border-radius:18px;margin:0}
+.prov2 .pl{width:60px;height:60px;margin-left:-30px;padding:17px 14px 17px 19px}
+.gifts{background:none;color:var(--ink);border-radius:0;padding:0;margin:0}
+.gifts h2{font-size:25px;margin:60px 0 6px}.gifts>p{margin:0 0 8px;font-size:16px;color:var(--mut)}
+.big{display:block;background:none;border-radius:0;color:var(--ink);padding:14px 0;margin:0;border-bottom:1px solid var(--line)}
+.big b{font-size:17px;color:var(--ink);font-weight:600;line-height:1.35}.big span{color:var(--mut)}
+.bon{display:block}.bon div,.bon div:last-child:nth-child(odd){display:block;background:none;border-radius:0;color:var(--ink);padding:14px 0;font-size:17px;font-weight:600;line-height:1.35;border-bottom:1px solid var(--line)}.bon div:last-child{border:0!important}
+.note{color:var(--mut);font-size:16px;margin:-8px 0 20px}
+.strip,.ex{margin:0 -22px;padding:0 22px 4px}
+.cir i{border:0;background:var(--card)}.cir b,.lbt b{color:var(--ink)}.lbt b{color:#fff}.cir button{color:var(--mut)}
+.cir .pl{background:var(--ink);fill:var(--bg)}
+.vo{background:none;border-radius:0;padding:13px 0;margin:0;border-bottom:1px solid var(--line)}.vo b{color:var(--ink);font-weight:600;font-size:16px}
+.vo i{background:var(--card)}.vo i svg{fill:var(--ink)}.vo u{background:var(--line)}.vo u:before{background:var(--ink)}
+.more{border-color:var(--line);margin-top:16px;color:var(--ink)}
+.ex b{font-weight:600}
+.gar{background:var(--card);color:var(--ink);border-radius:18px;padding:24px 20px;margin-top:60px}
+.gar h2{color:var(--ink);font-size:22px;margin:0 0 10px}.gar p{color:var(--mut)}.gar a{color:var(--ink)}
+.last{text-align:left;margin-top:60px}.last .pr{margin-bottom:8px}.last p{color:var(--mut)}.last p b{color:var(--ink);font-weight:600}
+.bar{background:var(--bg);border-color:var(--line)}.bar span b,.urgent .bar span b{color:var(--ink);font-weight:600}
+.over{color:var(--ink)}.round{border:0!important}
+:focus-visible{outline-color:var(--ink)}
+@media(max-width:350px){h1{font-size:30px}.pr b{font-size:46px}}
+
+.photo{position:relative;margin:-6px -22px -22px;height:318px;overflow:hidden}.photo img{width:278px;height:331px;display:block;margin:0 auto;clip-path:inset(0 0 18px);-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,#000 92%)}
+.first .brand{margin-bottom:0;position:relative;z-index:1}h1,.lead{position:relative}.first .lead{margin-bottom:24px}</style></head><body>
 <div id="ng">
 <main class="wrap">
   <section class="first" id="offer">
-    <p class="tag">Специальная цена · 24 часа</p>
-    <h1>Premium <em>по цене Стандарта</em></h1>
-    <p class="lvl">На любой уровень: A1-A2, A2-B1 или B1-B2</p>
-    <div class="pr"><s>789 zł</s><b>389 zł</b></div>
-    <p class="cap">Цена закроется через</p>
-    <div class="clock">
-      <div class="cell"><div class="num" id="h">--</div><div class="lbl" id="hl">часов</div></div>
-      <div class="cell"><div class="num" id="m">--</div><div class="lbl" id="ml">минут</div></div>
-      <div class="cell"><div class="num" id="s">--</div><div class="lbl" id="sl">секунд</div></div>
-    </div>
-    <a class="btn go" href="https://buy.stripe.com/7sYbJ3glHfDBcjIbX2bbG12">Забрать Premium за 389 zł</a>
-    <p class="pay">BLIK, карта, Apple Pay, Klarna, Revolut</p>
+    <p class="brand">Польский вслух</p>
+    <div class="photo"><img src="ng_foto.jpg" alt="Михаил, автор программы"></div>
+    <h1>Premium<br>по&nbsp;цене Стандарта</h1>
+    <p class="lead">Ты говоришь вслух, носитель проверяет каждое задание.</p>
+    <div class="pr"><b>389 zł</b><s>789 zł</s></div>
+    <a class="btn go" href="https://buy.stripe.com/7sYbJ3glHfDBcjIbX2bbG12">Забрать Premium</a>
+    <p class="left">Цена закроется через <b id="bt0"></b></p>
   </section>
 
   <h2>Что внутри программы</h2>
@@ -164,12 +211,12 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   </section>
 
   <section class="last">
-    <div class="pr"><s>789 zł</s><b>389 zł</b></div>
+    <div class="pr"><b>389 zł</b><s>789 zł</s></div>
     <p>Цена закроется через <b id="bt2"></b></p>
     <a class="btn go" id="go2" href="https://buy.stripe.com/7sYbJ3glHfDBcjIbX2bbG12">Забрать Premium</a>
   </section>
 </main>
-<div class="bar" id="bar"><div><span>Осталось<b id="bt"></b></span><a class="btn go" href="https://buy.stripe.com/7sYbJ3glHfDBcjIbX2bbG12">Забрать за 389 zł</a></div></div>
+<div class="bar" id="bar"><div><span>Осталось<b id="bt"></b></span><a class="btn go" href="https://buy.stripe.com/7sYbJ3glHfDBcjIbX2bbG12">Забрать Premium</a></div></div>
 <div class="lb" id="lb"><button aria-label="Закрыть">×</button><div id="lbc"></div></div>
 <div class="over">⏳ <b>Специальная цена закончилась.</b><br><br>Premium доступен по обычной цене 789 zł.<br>Хочешь начать? Напиши мне в Telegram: <a href="https://t.me/plkowski">@plkowski</a></div>
 </div>
@@ -188,7 +235,7 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
     while(nd=tw.nextNode())nd.nodeValue=nd.nodeValue.replace(/389 zł/g,'432 zł').replace(/789 zł/g,'892 zł');
   }
   function all(q){return [].slice.call(document.querySelectorAll(q))}
-  if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#2b3a8f');tg.setBackgroundColor('#0d0f1a')}catch(e){}}
+  if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#000000');tg.setBackgroundColor('#000000')}catch(e){}}
   function w(n,a,b,c){var x=n%100,y=n%10;return x>10&&x<20?c:y==1?a:y>1&&y<5?b:c}
   function p(n){return(n<10?'0':'')+n}
   function tick(){
@@ -196,10 +243,7 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
     if(l<=0){if(root.className!='closed'){root.className='closed';au.pause();closeLb()}return false}
     root.className=l<3600?'urgent':'';
     var h=Math.floor(l/3600),m=Math.floor(l%3600/60),s=l%60;
-    $('h').textContent=h;$('m').textContent=m;$('s').textContent=s;
-    $('hl').textContent=w(h,'час','часа','часов');
-    $('ml').textContent=w(m,'минута','минуты','минут');$('sl').textContent=w(s,'секунда','секунды','секунд');
-    $('bt').textContent=$('bt2').textContent=h+':'+p(m)+':'+p(s);
+    $('bt0').textContent=$('bt').textContent=$('bt2').textContent=h+':'+p(m)+':'+p(s);
     return true;
   }
   var au=$('au'),PL='<svg class="pl" viewBox="0 0 24 24"><path d="M5 2l17 10L5 22z"/></svg>';
@@ -214,7 +258,7 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
     exam:I('<rect x="24" y="17" width="45" height="60" rx="8" '+C+'/><path d="M34 32l3 3 5-6M34 47l3 3 5-6M34 62l3 3 5-6M50 33h10M50 48h10" '+S+'/><path d="M53 73l3-12 20-20 9 9-20 20z" '+G+'/><path d="M53 73l3-12 9 9z" '+K+'/>'),
     idi:I('<path d="M17 31a10 10 0 0 1 10-10h32a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10H39L27 68V57a10 10 0 0 1-10-10z" '+G+'/><path d="M39 63h22l10 10V63a8 8 0 0 0 8-8V43a8 8 0 0 0-6-7.800V47a14 14 0 0 1-14 14H41z" '+C+'/><path d="M29 34h28M29 44h18" '+S+'/>')
   };
-  $('big').innerHTML=IC.cal+'<div><b>365 дней доступа</b><span>вместо <s>90 дней</s>. Проходи в своём темпе и возвращайся к любому уроку</span></div>';
+  $('big').innerHTML='<div><b>365 дней доступа</b><span>вместо <s>90 дней</s>. Проходи в своём темпе и возвращайся к любому уроку</span></div>';
   /* отзывы */
   var CI=[['kira','Кира','сдала B2'],['igor','Игорь','стал тренером в Польше'],['edvin','Эдвин','«Всем большая рекомендация»'],['slyshu','Взяла Premium','«Теперь я слышу ошибки»'],['artem','Артём','«Это революция»'],['katya','Катя','B1 на 94%'],['b279','Сдал B2','госэкзамен, 79%'],['tatiana','Татьяна','«Почувствовала уверенность»'],['andrej','Андрей','свободно говорит по-польски'],['rostislav','Ростислав','заговорил за 21 урок'],['maryna','Марина','«Почувствовала прогресс»'],['alex84','Александр','B1 на 84 балла'],['telcb2','Сдал TELC B2','отзыв на польском'],['ukr','Premium','«Куратор просто золото»'],['dva','Прошла 2 уровня','отзыв на польском'],['sport','Пишет статьи','для польских изданий'],['oleg','Олег','«Много чёткой информации»'],['a2','Закончила A2','«Всё доступно и понятно»'],['pereezd','Переехал','«Польский реально помог»'],['chetvert','4-й язык','«Пошёл прогресс»'],['boroda','Ученик','«Всё реально огонь»'],['andrzej','Анджей','отзыв на польском'],['orange','Ученик','«Карманный помощник»'],['legko','Ученица','«Максимально легко»'],['lichno','Ученик','«Очень доволен»']];
   $('cir').innerHTML=CI.map(function(c){return '<button><i><img loading="lazy" src="otz/'+c[0]+'.jpg" alt=""></i>'+PL+'<b>'+c[1]+'</b>'+c[2]+'</button>'}).join('');
@@ -230,14 +274,14 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   document.querySelector('.more').onclick=function(){VB.forEach(function(b){b.hidden=false});this.remove()};
   /* уровни: цифры из карточек тарифов */
   var L=[
-    {n:[['21','урок'],['19+ ч','говоришь вслух'],['540','голосовых упражнений'],['340','интерактивных тестов'],['14','видео по грамматике'],['50 + 50','аудио и письменных заданий']],b:[]},
-    {n:[['21','урок'],['19+ ч','говоришь вслух'],['460','голосовых упражнений'],['520','интерактивных тестов'],['10','видео по грамматике'],['280 + 30','аудио и письменных заданий']],b:[['exam','Пробный экзамен B1'],['idi','Сборник идиом и выражений']]},
+    {n:[['21','уроков'],['19+ ч','говоришь вслух'],['540','голосовых упражнений'],['340','интерактивных тестов'],['14','видео по грамматике'],['50 + 50','аудио и письменных заданий']],b:[]},
+    {n:[['21','уроков'],['19+ ч','говоришь вслух'],['460','голосовых упражнений'],['520','интерактивных тестов'],['10','видео по грамматике'],['280 + 30','аудио и письменных заданий']],b:[['exam','Пробный экзамен B1'],['idi','Сборник идиом и выражений']]},
     {n:[['30','уроков'],['20+ ч','говоришь вслух'],['680','голосовых упражнений'],['500','интерактивных тестов'],['40 ч','длится программа'],['30','письменных заданий']],b:[['exam','Подготовка к экзамену']]}
   ],B=[['dict','Польский аудиословарь'],['lib','Библиотека книг, фильмов и сериалов'],['cert','Именной сертификат']];
   function lvl(i){
     all('.tabs button').forEach(function(b,k){b.setAttribute('aria-selected',k==i)});
     $('nums').innerHTML=L[i].n.map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('');
-    $('bon').innerHTML=L[i].b.concat(B).map(function(x){return '<div>'+IC[x[0]]+x[1]+'</div>'}).join('');
+    $('bon').innerHTML=L[i].b.concat(B).map(function(x){return '<div>'+'<span>'+x[1]+'</span>'+'</div>'}).join('');
   }
   all('.tabs button').forEach(function(b,i){b.onclick=function(){lvl(i)}});lvl(0);
   /* просмотр фото и видео */
@@ -257,7 +301,7 @@ h3{font-size:17px;margin:22px 0 10px;font-weight:700}
   function bar(){var a=$('offer').getBoundingClientRect().bottom<0,b=$('go2').getBoundingClientRect().top>innerHeight-20;$('bar').className='bar'+(a&&b?' on':'')}
   addEventListener('scroll',bar,{passive:true});addEventListener('resize',bar);bar();
   /* сверка с часами сервера, если на телефоне сбито время */
-  try{fetch(location.pathname+'?t='+Date.now(),{method:'HEAD',cache:'no-store'}).then(function(r){var t=Date.parse(r.headers.get('date'));if(t&&Math.abs(t-Date.now())>60000){off=t-Date.now();tick()}}).catch(function(){})}catch(e){}
+  try{fetch(location.href.split('?')[0]+'?t='+Date.now(),{method:'HEAD',cache:'no-store'}).then(function(r){var t=Date.parse(r.headers.get('date'));if(t&&Math.abs(t-Date.now())>60000){off=t-Date.now();tick()}}).catch(function(){})}catch(e){}
   tick();setInterval(tick,1000);
 })();
 </script>
